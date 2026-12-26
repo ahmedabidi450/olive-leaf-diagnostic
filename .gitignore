@@ -1,0 +1,15 @@
+# Environnement
+.venv/
+__pycache__/
+
+# Secrets : ne jamais commiter
+kaggle.json
+.kaggle/
+.env
+
+# Données et poids (trop lourds pour git)
+data/
+*.pt
+*.pth
+
+.torch/
